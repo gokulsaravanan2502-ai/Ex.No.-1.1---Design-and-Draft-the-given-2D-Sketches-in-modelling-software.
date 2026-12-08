@@ -43,6 +43,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## OUTPUT
 
+<img width="864" height="1152" alt="Gemini_Generated_Image_wujpt5wujpt5wujp" src="https://github.com/user-attachments/assets/0aa5b0e2-5721-406c-86c6-7e5dbc008395" />
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
